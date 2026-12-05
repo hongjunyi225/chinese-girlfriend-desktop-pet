@@ -1,0 +1,14 @@
+{
+  "name": "xiaojun-pet",
+  "version": "1.0.0",
+  "description": "中国大胸女友桌宠 · Chinese AI girlfriend desktop pet (Electron + alpha VP9)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "fetch:assets": "powershell -ExecutionPolicy Bypass -File tools/fetch-assets.ps1"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0"
+  },
+  "license": "MIT"
+}
