@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<title>小珺桌宠</title>
+<style>
+  html, body {
+    margin: 0; padding: 0;
+    width: 100%; height: 100%;
+    background: transparent;
+    overflow: hidden;
+    user-select: none;
+    cursor: default;
+  }
+  #stage {
+    position: relative;
+    width: 100%; height: 100%;
+  }
+  video.clip {
+    position: absolute;
+    left: 0; bottom: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: transparent;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .12s linear;
+  }
+  video.clip.on { opacity: 1; }
+  #tip {
+    position: absolute; left: 50%; bottom: 6px;
+    transform: translateX(-50%);
+    font: 12px/1.4 "Microsoft YaHei", sans-serif;
+    color: #fff; background: rgba(0,0,0,.55);
+    padding: 3px 8px; border-radius: 9px;
+    opacity: 0; transition: opacity .3s;
+    white-space: nowrap;
+  }
+  #tip.on { opacity: 1; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <video class="clip" id="v-idle"  src="assets/idle.webm"  muted playsinline></video>
+  <video class="clip" id="v-walk"  src="assets/walk.webm"  muted playsinline></video>
+  <video class="clip" id="v-face"  src="assets/face.webm"  muted playsinline></video>
+  <video class="clip" id="v-crawl" src="assets/crawl.webm" muted playsinline></video>
+  <video class="clip" id="v-side"  src="assets/side.webm"  muted playsinline></video>
+  <video class="clip" id="v-eat"   src="assets/eat.webm"   muted playsinline></video>
+  <div id="tip"></div>
+</div>
+<script src="renderer.js"></script>
+</body>
+</html>
